@@ -1,8 +1,8 @@
 import os
 
 REVIEW = (
-    "1/5. Life on Earth is a mandatory subscription you can't cancel "
-    "— only death refunds you."
+    "1/5. Nice planet, but the landlord is a ball of fire that can burn you "
+    "from 93 million miles away."
 )
 
 def main() -> None:
