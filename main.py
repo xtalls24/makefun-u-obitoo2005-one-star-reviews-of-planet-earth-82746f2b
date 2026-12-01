@@ -1,8 +1,8 @@
 import os
 
 REVIEW = (
-    "1/5. Nice planet, but the landlord is a ball of fire that can burn you "
-    "from 93 million miles away."
+    "1/5. Would not recommend this planet. Its sun keeps trying to set "
+    "me on fire."
 )
 
 def main() -> None:
